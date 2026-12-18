@@ -85,7 +85,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eac2c951df6b41d40a843ee2c96764b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _slider: {fileID: 0}
+  _slider: {fileID: 8558814418138442080}
   _stepCount: 10
 --- !u!1 &5840536103067662296
 GameObject:
